@@ -269,3 +269,9 @@ The usage figures on the motivation slide come from Microsoft's
 [January 2025 earnings call](https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q2)
 and [O*NET's 2025 U.S. job-posting data for business intelligence analysts](https://www.onetonline.org/link/demand/15-2051.01),
 based on Lightcast data.
+
+## NYC taxi data for Power BI
+
+`Trips.csv` contains New York City Taxi and Limousine Commission yellow taxi pickups in the five boroughs on 15 January 2025 with a positive recorded meter fare. `Zones.csv` contains the corresponding five-borough taxi zone lookup. [TLC trip records and zone lookup](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+
+`taxi-zones.geojson` contains zone boundaries from the city's open data portal. [NYC Taxi Zones](https://data.cityofnewyork.us/Transportation/NYC-Taxi-Zones/8meu-9t5y) · [NYC Open Data terms](https://data.cityofnewyork.us/stories/s/Terms-of-Use/k9k7-3cje/)

@@ -20,7 +20,7 @@ them. Pinned source URLs and expected hashes are in the script. If a source chan
 the script stops rather than silently substituting data. A `.partial` file is not accepted as a cache.
 
 The script writes the files below and `data/processed/preparation_report.json`, which records
-source URLs, hashes, row counts, exclusions and aggregate checks. Raw and processed files
+source URLs, hashes, row counts, exclusions and aggregate checks. The files created by the script
 remain ignored by Git. Notebooks use local reads only and run from the repository root.
 Existing legacy synthetic files may remain on an older checkout but are no longer used by
 the current notebooks; the fetch script does not delete unrelated local files.
@@ -41,6 +41,10 @@ the current notebooks; the fetch script does not delete unrelated local files.
 | `raw/co2_2023.csv` | 169 country records matched to the map | Session 3 |
 | `processed/event_study_results.csv` | Seven published event-time estimates and confidence-band bounds | Retained reference; superseded in Session 2 |
 | `raw/simpson_hotels.csv` | 24 constructed fictional hotels | Introductory mathematical illustration only |
+
+## NYC taxi data for Power BI
+
+Download the two CSV tables and the GeoJSON boundary file from [`raw/power-bi-taxi/`](raw/power-bi-taxi/). These files come with the repository.
 
 ## Daily US births
 
